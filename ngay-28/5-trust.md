@@ -1,43 +1,34 @@
-# Trạm 5 · Vì sao họ tin (ô 4)
-
-Cách làm: [docs/07](../docs/07-tram-5-vi-sao-ho-tin.md). Giữ nguyên các tiêu đề và cột đầu của bảng.
+# Trạm 5 · Vì sao họ tin
 
 ## Ba câu người duyệt mua luôn hỏi
 
-Trả lời bằng văn bản, cụ thể cho sản phẩm của bạn. Không viết "AI của chúng tôi rất chính xác". Thành thật về khoảng trống được điểm cao hơn bịa nội dung.
-
 ### 1. AI có bịa không, nói sai với khách thì sao?
 
-<!-- TODO -->
+Có thể. Biên bản là bản nháp; chủ trì cuộc họp phải duyệt quyết định và người nhận việc trước khi chia sẻ. Ca thiếu căn cứ không tự điền. Chưa có báo cáo eval trên tình huống Harbor Docs, nên chưa hứa tỷ lệ chính xác.
 
 ### 2. Dữ liệu có bị dùng để huấn luyện mô hình không?
 
-<!-- TODO: nói rõ loại dữ liệu của sản phẩm bạn (ghi âm, tin nhắn, thông tin phụ huynh, nội dung cuộc họp…) -->
+Dữ liệu gồm ghi âm, bản chép và nội dung cuộc họp. Chưa có hợp đồng nhà cung cấp mô hình hoặc điều khoản xử lý dữ liệu cho Harbor Docs; chưa thể cam kết “không huấn luyện”. Pilot chỉ dùng dữ liệu được phép/ẩn danh, và cần IT/pháp chế duyệt hợp đồng trước dữ liệu thật.
 
 ### 3. Công ty bạn ngừng hoạt động thì dữ liệu ở đâu, lấy lại thế nào?
 
-<!-- TODO -->
+Chưa có chính sách xuất/xóa đã được thực thi. Điều kiện mua: xuất được bản chép/biên bản dạng mở, có thời hạn bàn giao và biên bản xóa; thử quy trình trên một pilot trước hợp đồng.
 
 ## Bộ bằng chứng
 
-Cột "Trạng thái" ghi `Đã có` hoặc `Chưa có`. Đã có: ghi nội dung cụ thể. Chưa có: ghi người làm và deadline (dd/mm/yyyy). Không ô nào trống.
-
-| Tài sản | Trả lời câu gì | Nguồn trong khóa | Trạng thái | Nội dung cụ thể, hoặc người làm + deadline |
+| Tài sản | Trả lời câu gì | Nguồn | Trạng thái | Nội dung / người làm + deadline |
 |---|---|---|---|---|
-| Báo cáo eval | Đúng bao nhiêu %, ca nào chuyển người | Day 21 | <!-- TODO --> | <!-- TODO --> |
-| Rủi ro và trách nhiệm | Ai chịu khi sai, quyền dừng ở đâu | Day 22 | <!-- TODO --> | <!-- TODO --> |
-| Chuỗi cổng, luật dừng | Sai thì rút lại thế nào | Day 23 | <!-- TODO --> | <!-- TODO --> |
-| Kinh tế đơn vị | Bạn có sống đủ lâu để phục vụ tôi không | Day 24, Trạm 3 hôm nay | <!-- TODO --> | <!-- TODO --> |
-| Operating dashboard | Bạn có biết mình đang tốt hay xấu không | Day 27 | <!-- TODO --> | <!-- TODO --> |
-| Báo cáo cho người giữ tiền | Họ thấy giá trị bằng ngôn ngữ của họ | Hôm nay | <!-- TODO --> | <!-- TODO --> |
+| Báo cáo eval | Đúng bao nhiêu, chuyển người thế nào | Day 21 | Chưa có | PM + người QA, 30/12/2026, thử 20 cuộc họp được phép dùng |
+| Rủi ro và trách nhiệm | Ai chịu khi sai | Day 22 | Chưa có | PM + tư vấn pháp lý, 30/12/2026 |
+| Chuỗi cổng, luật dừng | Rút lại thế nào | Day 23 | Chưa có | PM phụ trách viết luật dừng và điều kiện rút pilot, hạn 23/12/2026 |
+| Kinh tế đơn vị | Sống đủ lâu? | Day 24, bài hôm nay | Đã có | File Excel bài giả định này; chưa phải dữ liệu vận hành |
+| Operating dashboard | Biết tốt/xấu? | Day 27 | Đã có | Dashboard Harbor Docs, còn nhiều chỉ số XÁM |
+| Báo cáo cho người giữ tiền | Giá trị bằng ngôn ngữ khách | Day 28 | Chưa có | Sales/Finance, 30/12/2026; cần số pilot |
 
 ## Báo cáo tháng gửi người giữ tiền
 
-Phác thảo 3–4 con số, nói bằng ngôn ngữ của người giữ tiền (như BIVA: vé, tiền, xếp hạng so với nhân viên), không phải độ chính xác mô hình.
-
-| Con số | Giá trị mẫu một tháng | Vì sao người giữ tiền quan tâm |
+| Con số | Giá trị mẫu một tháng | Vì sao quan tâm |
 |---|---|---|
-| <!-- TODO --> | | |
-| <!-- TODO --> | | |
-| <!-- TODO --> | | |
-| | | |
+| Biên bản hoàn thành | 285,6 kỳ vọng/336 họp | Đơn vị được tính tiền |
+| Giờ ghi chép tiết kiệm | 168 giờ theo đề | So với nhân công |
+| Hóa đơn Harbor Docs | 7,14 triệu đồng giả định | Chi ra bao nhiêu |

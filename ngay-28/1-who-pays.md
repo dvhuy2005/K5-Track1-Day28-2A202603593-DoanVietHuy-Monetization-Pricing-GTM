@@ -1,46 +1,42 @@
-# Trạm 1 · Ai trả tiền (ô 1)
-
-Cách làm: [docs/03](../docs/03-tram-1-ai-tra-tien.md). Giữ nguyên các tiêu đề `##`, cột đầu của mỗi bảng và chữ trước dấu `:` để script kiểm được. Xoá các dòng `<!-- … -->` khi đã viết xong cũng được.
+# Trạm 1 · Ai trả tiền
 
 ## Hai câu định vị
 
-| Kiểu | Câu định vị | Túi tiền (phần mềm / nhân sự / vận hành) | Ai duyệt chi | Khách đem bạn ra so với |
+| Kiểu | Câu định vị | Túi tiền | Ai duyệt chi | Khách so với |
 |---|---|---|---|---|
-| Câu A · công cụ, nền tảng | <!-- TODO: dạng "Nền tảng chatbot AI cho trung tâm…" --> | | | |
-| Câu B · nhận một phần việc đang có người làm | <!-- TODO: dạng "Tư vấn viên trực tin nhắn buổi tối…" --> | | | |
+| Câu A · nền tảng | Nền tảng biên bản họp AI cho doanh nghiệp | Phần mềm | Trưởng phòng CNTT/tài chính | Otter, Fireflies |
+| Câu B · nhận việc | Dịch vụ tạo biên bản họp hoàn thành, thay một phần giờ ghi chép của nhân viên | Nhân sự/vận hành | Trưởng bộ phận vận hành | Giờ công ghi chép |
 
 ## Câu được chọn
 
-- Chọn: <!-- TODO: A hoặc B -->
-- Lý do theo túi tiền: <!-- TODO: túi nào, ai gật đầu, bị so với cái gì, vì sao túi đó dễ chi hơn. Không chọn vì "nghe sang" -->
+- Chọn: B
+- Lý do theo túi tiền: Trưởng bộ phận vận hành có thể so chi phí với 30 phút ghi chép tiết kiệm mỗi cuộc họp; đây là giả thuyết bán hàng, chưa được khách xác nhận.
 
 ## Lần ngược 4 bước
 
-Cho câu đã chọn.
-
 | Bước | Câu trả lời |
 |---|---|
-| 1. Việc nào | <!-- TODO --> |
-| 2. Hôm nay ai làm | <!-- TODO --> |
-| 3. Đang tốn bao nhiêu (tiền, giờ công, khách mất) | <!-- TODO: có con số --> |
-| 4. Ai duyệt khoản đó | <!-- TODO: chức danh cụ thể --> |
+| 1. Việc nào | Tạo, rà và phân phối biên bản sau họp |
+| 2. Hôm nay ai làm | Người dự họp hoặc thư ký |
+| 3. Đang tốn bao nhiêu | Đề B: 336 họp × 0,5 giờ × 150.000đ = 25.200.000đ/tháng |
+| 4. Ai duyệt khoản đó | Trưởng bộ phận vận hành; giả thuyết cần xác minh |
 
 ## Phạm vi: nói thật
 
-Liệt kê việc người đang làm. Cột 2 ghi đúng một trong hai: `Sản phẩm nhận` hoặc `Vẫn để người`. Thêm dòng nếu cần.
-
 | Việc người đang làm | Sản phẩm nhận / Vẫn để người | Ghi chú |
 |---|---|---|
-| <!-- TODO --> | | |
-| | | |
-| | | |
+| Chuyển âm thanh thành chữ | Sản phẩm nhận | Chỉ khi có quyền ghi âm |
+| Tạo bản nháp biên bản | Sản phẩm nhận | Đánh dấu chỗ không chắc |
+| Xác nhận nội dung và quyết định | Vẫn để người | Chủ trì họp chịu trách nhiệm |
+| Chia sẻ bản đã duyệt | Vẫn để người | Không tự gửi bên ngoài |
+| Xử lý ca sai/nhạy cảm | Vẫn để người | Khách xử lý; biến thể HITL A |
 
 ## Định nghĩa một job
 
-- Một job là: <!-- TODO: một câu chặt, đếm được tự động, kiểu Intercom "sau câu trả lời cuối, khách không hỏi thêm" -->
+- Một job là: một cuộc họp thật tạo ra một biên bản được người có quyền mở hoặc chia sẻ trong kỳ, không tính bản demo.
 
 | Phép kiểm | Trả lời |
 |---|---|
-| Khách có coi đó là giá trị không (không phải "một lần gọi API")? | <!-- TODO --> |
-| Đếm tự động được không? Đếm bằng gì? | <!-- TODO --> |
-| Viết thành câu chặt được không? | <!-- TODO --> |
+| Khách coi đó là giá trị? | Có thể tiết kiệm thời gian ghi chép; cần phỏng vấn xác minh |
+| Đếm tự động được? | Sự kiện biên bản được mở/chia sẻ, khử trùng lặp theo meeting_id |
+| Câu chặt? | Một meeting_id có một biên bản và ít nhất một sự kiện mở/chia sẻ hợp lệ |

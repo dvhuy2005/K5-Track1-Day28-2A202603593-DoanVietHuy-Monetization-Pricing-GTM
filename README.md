@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Đoàn Việt Huy
+- Mã học viên: 2A202603593
+- Lớp: L3A
+- Bài đã chọn: B · Harbor Docs
+- Link Google Sheet (quyền xem): Không dùng Google Sheets; file Excel trong ngay-28/3-cost-price.xlsx
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Doanh nghiệp trả 25.000đ cho mỗi biên bản họp hoàn thành.
+- Dòng 2 · Mỗi đơn vị có lãi không: chi phí 6.356,43đ/job, biên lãi gộp mô hình 74,57% ở 85% completion giả định.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: bán trực tiếp cho bộ phận vận hành khi đang rà biên bản; còn thiếu eval và hợp đồng dữ liệu trước khi khách có thể tin.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,9 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: AI phản biện bản nháp; chưa thử với người lạ theo yêu cầu lab.
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Chưa đo với người lạ.
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| 85% là kết quả eval thật hay số đề? (AI phản biện) | Đã ghi rõ trên ONE-PAGER rằng đây là proxy từ đề, chưa phải eval thật. |
